@@ -1,0 +1,31 @@
+{
+  "name": "hello_greeting",
+  "version": "1.0.0",
+  "description": "一个简单的问候技能，用于测试 OpenClaw 环境。它接收一个名字并返回带时间的问候。",
+  "author": "YourName",
+  "main": "index.js",
+  "permissions": [],
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string",
+        "description": "要被问候的人的名字"
+      }
+    },
+    "required": ["name"]
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "message": {
+        "type": "string",
+        "description": "生成的问候语"
+      },
+      "timestamp": {
+        "type": "string",
+        "description": "当前时间戳"
+      }
+    }
+  }
+}
